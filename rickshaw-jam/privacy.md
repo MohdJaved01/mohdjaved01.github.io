@@ -58,7 +58,7 @@ review. I only see what Google Play shows every developer.
 
 ## How long information is kept
 - On your phone: until you clear the game's data or uninstall it.
-- Google Analytics for Firebase: event data is kept for 2 months, then deleted.
+- Google Analytics for Firebase: event data is kept for 2 months. Data linked to your device's identifiers is kept until 2 months after you last play, then deleted.
 - Firebase Crashlytics: crash reports are kept for 90 days.
 - Google AdMob: as described in Google's policies above.
 
