@@ -1,14 +1,15 @@
 ---
-title: Rickshaw Jam privacy policy
+title: Traffic Twist privacy policy
 permalink: /rickshaw-jam/privacy/
 ---
 
-# Rickshaw Jam privacy policy
+# Traffic Twist privacy policy
 
-*Last updated: 6 December 2026*
+*Last updated: 17 December 2026*
 
-Rickshaw Jam is a puzzle game for Android, made by Mohd Javed, an independent developer ("I", "me"). This policy
-explains what information the game uses, why, and the choices you have.
+Traffic Twist: Rickshaw Puzzle (called Rickshaw Jam before December 2026) is a puzzle game for Android, made by Mohd
+Javed, an independent developer ("I", "me"). This policy explains what information the game uses, why, and the
+choices you have.
 
 **In short:** the game has no accounts and never asks for your name, email, contacts, photos or precise location.
 Your progress is saved only on your phone. The game shows ads, and it uses Google services to measure how the game
@@ -63,14 +64,14 @@ review. I only see what Google Play shows every developer.
 - Google AdMob: as described in Google's policies above.
 
 ## Children
-Rickshaw Jam is meant for players aged 13 and over and isn't directed at children. I don't knowingly collect
+Traffic Twist is meant for players aged 13 and over and isn't directed at children. I don't knowingly collect
 personal information from children under 13. If you believe a child has provided personal information through the
 game, contact me and I'll help remove it.
 
 ## Your choices and rights
 - Play without any network connection: the whole game works offline, and nothing is sent while you're offline.
 - Reset your advertising ID or opt out of personalised ads in Android settings (see "Ads").
-- Clear the game's data in **Settings → Apps → Rickshaw Jam → Storage**, or uninstall it.
+- Clear the game's data in **Settings → Apps → Traffic Twist → Storage**, or uninstall it.
 - Depending on where you live, you may have rights to access, correct or delete information about you. I don't hold
   information that identifies you, but you can contact me and I'll help with any request involving the Google
   services above.
