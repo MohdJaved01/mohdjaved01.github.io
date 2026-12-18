@@ -5,7 +5,7 @@ permalink: /rickshaw-jam/privacy/
 
 # Traffic Twist privacy policy
 
-*Last updated: 17 December 2026*
+*Last updated: 18 December 2026*
 
 Traffic Twist: Rickshaw Puzzle (called Rickshaw Jam before December 2026) is a puzzle game for Android, made by Mohd
 Javed, an independent developer ("I", "me"). This policy explains what information the game uses, why, and the
@@ -42,8 +42,9 @@ All of this information travels encrypted (HTTPS/TLS).
 ## Ads
 Ads are provided by Google AdMob. Depending on your choices and the law where you live, they may be personalised
 using the advertising ID and information about your interests. If you're in the European Economic Area, the United
-Kingdom or Switzerland, the game asks for your consent before personalised ads are shown, using Google's consent
-form.
+Kingdom or Switzerland, the game asks for your consent with Google's consent form before personalised ads are shown,
+and Google Analytics follows the same answer. You can change your answer at any time in the game's
+**Settings → Privacy options**.
 
 You can reset your advertising ID or opt out of personalised ads at any time. On most Android phones, go to
 **Settings → Google → Ads**; on Android 12 and later, try **Settings → Privacy → Ads**.
@@ -71,6 +72,8 @@ game, contact me and I'll help remove it.
 ## Your choices and rights
 - Play without any network connection: the whole game works offline, and nothing is sent while you're offline.
 - Reset your advertising ID or opt out of personalised ads in Android settings (see "Ads").
+- In the European Economic Area, the United Kingdom or Switzerland, change your consent at any time in the game's
+  **Settings → Privacy options**.
 - Clear the game's data in **Settings → Apps → Traffic Twist → Storage**, or uninstall it.
 - Depending on where you live, you may have rights to access, correct or delete information about you. I don't hold
   information that identifies you, but you can contact me and I'll help with any request involving the Google
